@@ -1,6 +1,6 @@
 context:
   name: netbird
-  version: "0.85.2"
+  version: "0.86.0"
   version_ldflag: github.com/netbirdio/netbird/version.version=${{ version }}
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://github.com/netbirdio/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: fb661f07545b665e54d50e1f970b3bafa2162f67c0e820f928117b9a28028ff6
+    sha256: 85ae6800b03b1229cb1d9e5991f8bf1b47a1d35300b341dbd0ca585ad9b9c6a0
     target_directory: src
   - url: https://raw.githubusercontent.com/jmespath/go-jmespath/b89213a6ec69212a244ef0d07d893bef7f2d9091/LICENSE
     sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
